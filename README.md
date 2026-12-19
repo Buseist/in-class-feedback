@@ -1,4 +1,4 @@
-Give & Grow
+Hidden Reservoir
 
 ## Project Overview
 Hidden Reservoir is an interactive experiment based on the concept of feedback. The user controls a draining reservoir and tries to stop it close to 50 units. The project explores how the information available to users can influence their decisions and actions.
